@@ -1,0 +1,2139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أبو مهيب للدهانات - شركة متخصصة في الدهانات والديكور | السعودية</title>
+    <meta name="description" content="شركة أبو مهيب للدهانات - رواد في مجال الدهانات والديكور في السعودية. نقدم خدمات احترافية بجودة عالمية وأسعار منافسة.">
+    <meta name="keywords" content="دهانات, ديكور, أبو مهيب للدهاناتوابو مهيب, دهانات منازل, دهانات مكاتب, عوازل مائية, ديكورات جبسية, السعودية">
+    
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "name": "أبو مهيب للدهانات",
+        "description": "شركة متخصصة في الدهانات والديكور في المملكة العربية السعودية",
+        "url": "https://abumheeb-paints.com",
+        "telephone": "+966-56-963-4741",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "SA",
+            "addressRegion": "المملكة العربية السعودية"
+        },
+        "areaServed": "المملكة العربية السعودية",
+        "serviceType": "دهانات وديكور"
+    }
+    </script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #8B5FBF;
+            --primary-dark: #6B46C1;
+            --secondary: #FF6B6B;
+            --accent: #4ECDC4;
+            --gold: #FFD700;
+            --light: #F8FAFC;
+            --dark: #1A202C;
+            --gray: #718096;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            --gold-gradient: linear-gradient(135deg, #FFD700, #FFA500);
+            --shadow: 0 20px 40px rgba(0,0,0,0.1);
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background: var(--light);
+            color: var(--dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* الهيدر المتطور */
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1.2rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .header.scrolled {
+            padding: 0.8rem 0;
+            background: rgba(255, 255, 255, 0.98);
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: 900;
+            font-size: 1.8rem;
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-icon {
+            background: var(--gradient);
+            width: 60px;
+            height: 60px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            box-shadow: 0 8px 20px rgba(139, 95, 191, 0.3);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 8px 0;
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 0;
+            height: 3px;
+            background: var(--primary);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .nav-cta {
+            background: var(--gradient);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition);
+            box-shadow: 0 8px 20px rgba(139, 95, 191, 0.3);
+        }
+        
+        .nav-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(139, 95, 191, 0.4);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--dark);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .mobile-menu-btn:hover {
+            color: var(--primary);
+        }
+        
+        /* الهيرو المتطور */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 140px 0 80px;
+            background: var(--gradient);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M1200 120L0 16.48 0 0 1200 0 1200 120z" fill="%23ffffff"/></svg>');
+            background-size: 100% 200px;
+            background-repeat: no-repeat;
+            background-position: bottom;
+        }
+        
+        .hero-content {
+            flex: 1;
+            z-index: 2;
+            max-width: 650px;
+        }
+        
+        .hero-badge {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            padding: 12px 25px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 2rem;
+            font-weight: 700;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .hero-badge i {
+            color: var(--gold);
+        }
+        
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            font-weight: 900;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .hero-content p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--gold);
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .hero-visual {
+            flex: 1;
+            z-index: 2;
+            position: relative;
+        }
+        
+        .floating-card {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transition: var(--transition);
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .floating-card:nth-child(1) {
+            top: 10%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+        
+        .floating-card:nth-child(2) {
+            top: 40%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+        
+        .floating-card:nth-child(3) {
+            bottom: 20%;
+            left: 15%;
+            animation-delay: 4s;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .floating-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .card-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2rem;
+            color: white;
+        }
+        
+        /* الأزرار المتطورة */
+        .buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 16px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: 0.5s;
+        }
+        
+        .btn:hover::before {
+            left: 100%;
+        }
+        
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .btn-gold {
+            background: var(--gold-gradient);
+            color: var(--dark);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        /* الأقسام العامة */
+        .section {
+            padding: 6rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+            position: relative;
+            font-weight: 900;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 100px;
+            height: 5px;
+            background: var(--gradient);
+            border-radius: 3px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: var(--gray);
+            margin-bottom: 4rem;
+            max-width: 700px;
+            margin-right: auto;
+            margin-left: auto;
+            font-size: 1.3rem;
+            line-height: 1.8;
+        }
+        
+        /* قسم الخدمات المتطور */
+        .services {
+            background: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .service-card {
+            background: var(--light);
+            padding: 3rem 2rem;
+            border-radius: 25px;
+            text-align: center;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-15px);
+            border-color: var(--primary);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+        }
+        
+        .service-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient);
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            color: white;
+            font-size: 2.5rem;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+            background: var(--gold-gradient);
+        }
+        
+        .service-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        .service-card p {
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .service-features {
+            list-style: none;
+            text-align: right;
+        }
+        
+        .service-features li {
+            padding: 8px 0;
+            color: var(--dark);
+            position: relative;
+            padding-right: 25px;
+        }
+        
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+        
+        /* المعرض المتطور */
+        .gallery {
+            background: var(--light);
+        }
+        
+        .gallery-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 4rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 12px 25px;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(139, 95, 191, 0.3);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        
+        .gallery-item {
+            border-radius: 20px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            background: white;
+            position: relative;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-item-overlay {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(transparent, rgba(139, 95, 191, 0.9));
+            display: flex;
+            align-items: flex-end;
+            justify-content: flex-start;
+            padding: 2rem;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-item-info h3 {
+            color: white;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .gallery-item-info p {
+            color: rgba(255,255,255,0.8);
+        }
+        
+        /* قسم رفع المشاريع المتطور */
+        .project-upload {
+            background: white;
+        }
+        
+        .upload-container {
+            background: var(--light);
+            padding: 4rem;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            max-width: 900px;
+            margin: 0 auto;
+            border: 3px dashed var(--primary);
+            transition: var(--transition);
+        }
+        
+        .upload-container:hover {
+            border-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+        
+        .upload-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .upload-option {
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 20px;
+            border: 3px dashed var(--primary);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .upload-option::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient);
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .upload-option:hover {
+            transform: translateY(-10px);
+            border-color: var(--secondary);
+            color: white;
+        }
+        
+        .upload-option:hover::before {
+            opacity: 1;
+        }
+        
+        .upload-option:hover i,
+        .upload-option:hover h4,
+        .upload-option:hover p {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .upload-option i {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+        
+        .upload-option:hover i {
+            color: white;
+            transform: scale(1.2);
+        }
+        
+        .upload-option h4 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            transition: var(--transition);
+        }
+        
+        .upload-form {
+            text-align: right;
+            margin-top: 3rem;
+            display: none;
+        }
+        
+        .form-group {
+            margin-bottom: 2rem;
+            text-align: right;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+            color: var(--dark);
+            font-size: 1.1rem;
+        }
+        
+        .upload-form input,
+        .upload-form textarea,
+        .upload-form select {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 15px;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            background: white;
+        }
+        
+        .upload-form input:focus,
+        .upload-form textarea:focus,
+        .upload-form select:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(139, 95, 191, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        /* قسم العروض المتطور */
+        .offers {
+            background: var(--gradient);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .offers::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M1200 120L0 16.48 0 0 1200 0 1200 120z" fill="%23ffffff"/></svg>');
+            background-size: 100% 150px;
+            background-repeat: no-repeat;
+            background-position: top;
+            opacity: 0.1;
+        }
+        
+        .offers .section-title {
+            color: white;
+        }
+        
+        .offers .section-title::after {
+            background: var(--gold-gradient);
+        }
+        
+        .offers .section-subtitle {
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 4rem;
+        }
+        
+        .offer-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 3rem 2rem;
+            border-radius: 25px;
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .offer-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gold-gradient);
+        }
+        
+        .offer-card:hover {
+            transform: translateY(-15px);
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+        }
+        
+        .offer-badge {
+            background: var(--gold-gradient);
+            color: var(--dark);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 900;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+        
+        .offer-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        .offer-card .price {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--gold);
+            margin: 1.5rem 0;
+        }
+        
+        .offer-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+        
+        .offer-features li {
+            padding: 10px 0;
+            position: relative;
+            padding-right: 30px;
+        }
+        
+        .offer-features li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        /* الفوتر المتطور */
+        .footer {
+            background: var(--dark);
+            color: white;
+            padding: 5rem 0 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-column h3 {
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #CBD5E0;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-right: 10px;
+        }
+        
+        .footer-links a i {
+            color: var(--primary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .social-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1.3rem;
+        }
+        
+        .social-btn:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+        
+        .whatsapp { background: #25D366; }
+        .facebook { background: #1877F2; }
+        .tiktok { background: #000000; }
+        .instagram { background: #E4405F; }
+        .twitter { background: #1DA1F2; }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 3rem;
+            border-top: 1px solid #4A5568;
+            color: #CBD5E0;
+            font-size: 1.1rem;
+        }
+        
+        /* واتساب عائم متطور */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            z-index: 1000;
+        }
+        
+        .float-whatsapp {
+            background: #25D366;
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+            animation: pulse 2s infinite;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .float-whatsapp:hover {
+            transform: scale(1.1);
+            animation: none;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5); }
+            50% { transform: scale(1.1); box-shadow: 0 15px 40px rgba(37, 211, 102, 0.7); }
+            100% { transform: scale(1); box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5); }
+        }
+        
+        /* زر عرض قسم المبرمج */
+        .developer-toggle {
+            position: fixed;
+            bottom: 120px;
+            left: 30px;
+            z-index: 1000;
+        }
+        
+        .developer-toggle-btn {
+            background: #667eea;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.5);
+            animation: pulse-blue 2s infinite;
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .developer-toggle-btn:hover {
+            transform: scale(1.1);
+            animation: none;
+        }
+        
+        @keyframes pulse-blue {
+            0% { transform: scale(1); box-shadow: 0 10px 30px rgba(102, 126, 234, 0.5); }
+            50% { transform: scale(1.1); box-shadow: 0 15px 40px rgba(102, 126, 234, 0.7); }
+            100% { transform: scale(1); box-shadow: 0 10px 30px rgba(102, 126, 234, 0.5); }
+        }
+        
+        /* قسم المبرمج المخفي */
+        .developer-section {
+            padding: 6rem 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+            display: none;
+        }
+
+        .developer-section.active {
+            display: block;
+        }
+
+        .developer-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M1200 120L0 16.48 0 0 1200 0 1200 120z" fill="%23ffffff"/></svg>');
+            background-size: 100% 150px;
+            background-repeat: no-repeat;
+            background-position: bottom;
+            opacity: 0.1;
+        }
+
+        .developer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .developer-profile {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .developer-image {
+            text-align: center;
+        }
+
+        .developer-avatar {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255,255,255,0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            transition: var(--transition);
+        }
+
+        .developer-avatar:hover {
+            transform: scale(1.05);
+            border-color: var(--gold);
+        }
+
+        .developer-info {
+            text-align: right;
+        }
+
+        .developer-badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .developer-badge i {
+            color: var(--gold);
+        }
+
+        .developer-name {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 900;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .developer-title {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .developer-description {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            margin-bottom: 3rem;
+            opacity: 0.95;
+        }
+
+        .skills-section {
+            margin: 3rem 0;
+        }
+
+        .skills-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--gold);
+            text-align: center;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(20px);
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: var(--transition);
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.25);
+            border-color: var(--gold);
+        }
+
+        .skill-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2.5rem;
+            color: var(--gold);
+            transition: var(--transition);
+        }
+
+        .skill-card:hover .skill-icon {
+            transform: scale(1.2);
+            background: var(--gold-gradient);
+            color: var(--dark);
+        }
+
+        .skill-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-level {
+            height: 8px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .skill-progress {
+            height: 100%;
+            background: var(--gold-gradient);
+            border-radius: 10px;
+            transition: width 1s ease-in-out;
+        }
+
+        .developer-cta {
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .btn-developer {
+            background: var(--gold-gradient);
+            color: var(--dark);
+            padding: 18px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 900;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 15px 35px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn-developer:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 25px 50px rgba(255, 215, 0, 0.6);
+        }
+        
+        /* التجاوب المتقدم */
+        @media (max-width: 1200px) {
+            .container {
+                max-width: 1140px;
+            }
+            
+            .hero-content h1 {
+                font-size: 3.5rem;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .container {
+                max-width: 960px;
+            }
+            
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 120px 0 60px;
+            }
+            
+            .hero-content {
+                max-width: 100%;
+                margin-bottom: 3rem;
+            }
+            
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .hero-visual {
+                width: 100%;
+                height: 400px;
+            }
+            
+            .floating-card {
+                position: relative;
+                margin: 1rem;
+                animation: none;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .upload-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .developer-profile {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .developer-info {
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                max-width: 720px;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+            
+            .upload-container {
+                padding: 2rem;
+            }
+            
+            .developer-avatar {
+                width: 200px;
+                height: 200px;
+            }
+            
+            .developer-name {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .gallery-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .filter-btn {
+                width: 200px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .floating-whatsapp,
+            .developer-toggle {
+                bottom: 20px;
+                left: 20px;
+            }
+            
+            .float-whatsapp {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+            
+            .developer-toggle-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- الهيدر المتطور -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <span>أبو مهيب للدهانات</span>
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#services">خدماتنا</a></li>
+                    <li><a href="#gallery">معرض الأعمال</a></li>
+                    <li><a href="#upload">رفع مشروعك</a></li>
+                    <li><a href="#offers">العروض</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+                <a href="https://wa.me/966569634741" class="nav-cta" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    اطلب الآن
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- الهيرو المتطور -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap;">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-crown"></i>
+                        <span>الشركة الرائدة في الدهانات بالمملكة</span>
+                    </div>
+                    <h1>أبو مهيب للدهانات والديكور</h1>
+                    <p>نحو عالم من الألوان والإبداع. نقدم حلولاً متكاملة تجمع بين الجودة العالمية والإبداع المحلي.</p>
+                    <div class="buttons">
+                        <button class="btn btn-primary" onclick="openWhatsApp()">
+                            <i class="fab fa-whatsapp"></i>
+                            تواصل مباشر
+                        </button>
+                        <button class="btn btn-secondary" onclick="scrollToSection('upload')">
+                            <i class="fas fa-upload"></i>
+                            ابدأ مشروعك
+                        </button>
+                        <button class="btn btn-gold" onclick="scrollToSection('gallery')">
+                            <i class="fas fa-images"></i>
+                            شاهد أعمالنا
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">مشروع مكتمل</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">عملاء راضون</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">سنوات خبرة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card">
+                        <div class="card-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>دهانات المنازل</h3>
+                        <p>جودة واستدامة</p>
+                    </div>
+                    <div class="floating-card">
+                        <div class="card-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>دهانات المكاتب</h3>
+                        <p>احترافية وأناقة</p>
+                    </div>
+                    <div class="floating-card">
+                        <div class="card-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>أعمال الديكور</h3>
+                        <p>إبداع وتميز</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات المتطور -->
+    <section id="services" class="services section">
+        <div class="container">
+            <h2 class="section-title">خدماتنا المتكاملة</h2>
+            <p class="section-subtitle">نقدم مجموعة شاملة من خدمات الدهانات والديكور بأعلى معايير الجودة العالمية</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>دهانات المنازل</h3>
+                    <p>تحويل منزلك إلى تحفة فنية بأجود أنواع الدهانات وأحدث تقنيات التنفيذ</p>
+                    <ul class="service-features">
+                        <li>دهانات غرف النوم والمعيشة</li>
+                        <li>دهانات المطابخ والحمامات</li>
+                        <li>غرف الأطفال بألوان مبتكرة</li>
+                        <li>تشطيبات فاخرة ومميزة</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>دهانات المكاتب</h3>
+                    <p>بيئة عمل احترافية تلهم الإبداع وتعكس هوية شركتك بشكل مميز</p>
+                    <ul class="service-features">
+                        <li>دهانات المكاتب الإدارية</li>
+                        <li>قاعات الاجتماعات</li>
+                        <li>المؤسسات والشركات</li>
+                        <li>تصاميم تحفيزية للعمل</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>أعمال الديكور</h3>
+                    <p>لمسات إبداعية تجعل من مساحتك تحفة فنية تنبض بالحياة والجمال</p>
+                    <ul class="service-features">
+                        <li>ديكورات جبسية مبتكرة</li>
+                        <li>تنسيق ألوان متكامل</li>
+                        <li>جدران مميزة وفنية</li>
+                        <li>تشطيبات ديكور فاخرة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المعرض المتطور -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <h2 class="section-title">معرض أعمالنا</h2>
+            <p class="section-subtitle">شاهد إبداعاتنا في مختلف مجالات الدهانات والديكور من خلال أحدث مشاريعنا</p>
+            <div class="gallery-controls">
+                <button class="filter-btn active" data-filter="all">جميع الأعمال</button>
+                <button class="filter-btn" data-filter="home">دهانات منازل</button>
+                <button class="filter-btn" data-filter="office">دهانات مكاتب</button>
+                <button class="filter-btn" data-filter="decor">أعمال ديكور</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- سيتم إضافة الصور ديناميكياً -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم رفع المشاريع المتطور -->
+    <section id="upload" class="project-upload section">
+        <div class="container">
+            <h2 class="section-title">ابدأ مشروعك الآن</h2>
+            <p class="section-subtitle">ارفع صور أو فيديو لمشروعك واحصل على استشارة مجانية وتقدير سعر فوري</p>
+            
+            <div class="upload-container">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary);">كيف تريد بدء مشروعك؟</h3>
+                <p style="font-size: 1.2rem; color: var(--gray); margin-bottom: 2rem;">اختر الطريقة المناسبة لك وابدأ رحلة تحويل مساحتك إلى تحفة فنية</p>
+                
+                <div class="upload-options">
+                    <div class="upload-option" onclick="showUploadForm('images')">
+                        <i class="fas fa-images"></i>
+                        <h4>رفع صور المشروع</h4>
+                        <p>ارفع صور متعددة للمكان من زوايا مختلفة للحصول على أفضل تقييم</p>
+                    </div>
+                    <div class="upload-option" onclick="showUploadForm('video')">
+                        <i class="fas fa-video"></i>
+                        <h4>رفع فيديو للمشروع</h4>
+                        <p>ارفع فيديو للمكان لرؤية شاملة ودقيقة تساعد في التخطيط الأمثل</p>
+                    </div>
+                </div>
+                
+                <div class="upload-form" id="uploadForm">
+                    <div class="form-group">
+                        <label for="projectType">نوع المشروع:</label>
+                        <select id="projectType" required>
+                            <option value="">اختر نوع المشروع</option>
+                            <option value="home">منزل</option>
+                            <option value="villa">فيلا</option>
+                            <option value="apartment">شقة</option>
+                            <option value="office">مكتب/شركة</option>
+                            <option value="commercial">منشأة تجارية</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="projectArea">المساحة التقريبية (م²):</label>
+                        <input type="number" id="projectArea" placeholder="أدخل المساحة بالمتر المربع" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="projectLocation">الموقع:</label>
+                        <input type="text" id="projectLocation" placeholder="المدينة والحي والموقع الدقيق" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="clientName">اسمك الكريم:</label>
+                        <input type="text" id="clientName" placeholder="الاسم الكامل" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="clientPhone">رقم الهاتف:</label>
+                        <input type="tel" id="clientPhone" placeholder="05xxxxxxxx" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="projectDescription">وصف المشروع والتوقعات:</label>
+                        <textarea id="projectDescription" rows="5" placeholder="صف لنا ما تريد تحقيقه، الألوان المفضلة، الميزانية المتوقعة، وأي تفاصيل أخرى"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label id="mediaLabel">رفع الوسائط:</label>
+                        <input type="file" id="projectMedia" accept="image/*,video/*" multiple required style="padding: 20px; border: 2px dashed #cbd5e0; background: #f7fafc;">
+                        <small id="mediaHelp" style="display: block; margin-top: 10px; color: var(--gray);">يمكنك رفع multiple صور أو فيديو واحد (الحجم الأقصى 50MB للملف)</small>
+                    </div>
+                    
+                    <button type="button" class="btn btn-primary" onclick="submitProject()" style="width: 100%; margin-top: 2rem; padding: 20px; font-size: 1.3rem;">
+                        <i class="fas fa-paper-plane"></i> إرسال الطلب والحصول على استشارة مجانية
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم العروض المتطور -->
+    <section id="offers" class="offers section">
+        <div class="container">
+            <h2 class="section-title">عروضنا الحصرية</h2>
+            <p class="section-subtitle">استفد من عروضنا المميزة المصممة خصيصاً لتلبية جميع احتياجاتك</p>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">الأكثر طلباً</div>
+                    <h3>باقة التأسيس الكامل</h3>
+                    <div class="price">5,000 ر.س</div>
+                    <p>تشطيب كامل للمنزل مع أحدث تقنيات الدهانات</p>
+                    <ul class="offer-features">
+                        <li>دهانات داخلية وخارجية</li>
+                        <li>عوازل مائية وحرارية</li>
+                        <li>ديكورات جبسية أساسية</li>
+                        <li>ضمان 5 سنوات</li>
+                        <li>استشارة ألوان مجانية</li>
+                    </ul>
+                    <button class="btn btn-gold" onclick="openWhatsApp('باقة التأسيس الكامل - 5000 ريال')">
+                        <i class="fab fa-whatsapp"></i> اطلب الباقة
+                    </button>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">عرض محدود</div>
+                    <h3>باقة التجديد الشامل</h3>
+                    <div class="price">3,500 ر.س</div>
+                    <p>تجديد كامل للمنزل بأحدث صيحات الدهانات</p>
+                    <ul class="offer-features">
+                        <li>دهانات داخلية متكاملة</li>
+                        <li>تنظيف وتحضير الأسطح</li>
+                        <li>إصلاح الشقوق والعيوب</li>
+                        <li>ضمان 3 سنوات</li>
+                        <li>تنسيق ألوان احترافي</li>
+                    </ul>
+                    <button class="btn btn-gold" onclick="openWhatsApp('باقة التجديد الشامل - 3500 ريال')">
+                        <i class="fab fa-whatsapp"></i> اطلب الباقة
+                    </button>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">عرض خاص</div>
+                    <h3>باقة الصيانة السنوية</h3>
+                    <div class="price">1,200 ر.س/سنوياً</div>
+                    <p>رعاية شاملة لمنزلك طوال العام</p>
+                    <ul class="offer-features">
+                        <li>صيانة دورية كل 6 أشهر</li>
+                        <li>إصلاحات فورية</li>
+                        <li>تنظيف وصيانة الدهانات</li>
+                        <li>استشارات مستمرة</li>
+                        <li>خصم 20% على أي تجديدات</li>
+                    </ul>
+                    <button class="btn btn-gold" onclick="openWhatsApp('باقة الصيانة السنوية - 1200 ريال')">
+                        <i class="fab fa-whatsapp"></i> اطلب الباقة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المبرمج المخفي -->
+    <section id="developer" class="developer-section">
+        <div class="developer-container">
+            <div class="developer-profile">
+                <div class="developer-image">
+                    <img src="image/abd.jpg" 
+                         alt="عبد الله حسين - مبرمج مواقع" class="developer-avatar">
+                </div>
+                <div class="developer-info">
+                    <div class="developer-badge">
+                        <i class="fas fa-code"></i>
+                        <span>مطور مواقع محترف</span>
+                    </div>
+                    <h1 class="developer-name">عبد الله حسين</h1>
+                    <h2 class="developer-title">مهندس برمجيات ومطور مواقع ويب</h2>
+                    <p class="developer-description">
+                        مبرمج ومطور مواقع ويب محترف مع أكثر من 5 سنوات من الخبرة في مجال البرمجة وتطوير الويب. 
+                        متخصص في إنشاء مواقع إلكترونية احترافية بتقنيات حديثة وتصاميم مبتكرة تلبي احتياجات العملاء 
+                        وتواكب أحدث trends في عالم البرمجة والتكنولوجيا.
+                    </p>
+                    
+                    <div class="skills-section">
+                        <h3 class="skills-title">المهارات التقنية</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <h4 class="skill-name">HTML5</h4>
+                                <p>بناء هيكل المواقع</p>
+                                <div class="skill-level">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fab fa-css3-alt"></i>
+                                </div>
+                                <h4 class="skill-name">CSS3</h4>
+                                <p>تصميم وتنسيق المواقع</p>
+                                <div class="skill-level">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fab fa-js"></i>
+                                </div>
+                                <h4 class="skill-name">JavaScript</h4>
+                                <p>برمجة التفاعلية</p>
+                                <div class="skill-level">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fab fa-react"></i>
+                                </div>
+                                <h4 class="skill-name">React</h4>
+                                <p>تطبيقات ويب تفاعلية</p>
+                                <div class="skill-level">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fab fa-node-js"></i>
+                                </div>
+                                <h4 class="skill-name">Node.js</h4>
+                                <p>برمجة الخوادم</p>
+                                <div class="skill-level">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h4 class="skill-name">Databases</h4>
+                                <p>قواعد البيانات</p>
+                                <div class="skill-level">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="developer-cta">
+                        <button class="btn-developer" onclick="contactDeveloper()">
+                            <i class="fas fa-comments"></i>
+                            تواصل مع المبرمج عبد الله حسين
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر المتطور -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>أبو مهيب للدهانات</h3>
+                    <p style="color: #CBD5E0; line-height: 1.8; margin-bottom: 2rem;">رواد في مجال الدهانات والديكور في المملكة العربية السعودية. نتميز بالجودة العالمية والإبداع المحلي.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn tiktok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                        <li><a href="#services"><i class="fas fa-paint-roller"></i> خدماتنا</a></li>
+                        <li><a href="#gallery"><i class="fas fa-images"></i> معرض الأعمال</a></li>
+                        <li><a href="#upload"><i class="fas fa-upload"></i> رفع مشروعك</a></li>
+                        <li><a href="#offers"><i class="fas fa-tag"></i> العروض</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>خدماتنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-home"></i> دهانات المنازل</a></li>
+                        <li><a href="#"><i class="fas fa-building"></i> دهانات المكاتب</a></li>
+                        <li><a href="#"><i class="fas fa-palette"></i> أعمال الديكور</a></li>
+                        <li><a href="#"><i class="fas fa-tint"></i> العوازل المائية</a></li>
+                        <li><a href="#"><i class="fas fa-lightbulb"></i> استشارات الألوان</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>معلومات الاتصال</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+966569634741"><i class="fas fa-phone"></i> +966 56 963 4741</a></li>
+                        <li><a href="mailto:info@abumheeb-paints.com"><i class="fas fa-envelope"></i> info@abumheeb-paints.com</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> المملكة العربية السعودية</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> الأحد - الخميس: 8 ص - 6 م</a></li>
+                        <li><a href="#"><i class="fas fa-car"></i> خدمة التنقل لكافة المناطق</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2024 أبو مهيب للدهانات - جميع الحقوق محفوظة | تم التصميم والتطوير بأعلى معايير الجودة العالمية</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- واتساب عائم متطور -->
+    <div class="floating-whatsapp">
+        <a href="https://wa.me/966569634741" target="_blank" class="float-whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- زر عرض قسم المبرمج -->
+    <div class="developer-toggle">
+        <button class="developer-toggle-btn" id="developerToggle">
+            <i class="fas fa-code"></i>
+        </button>
+    </div>
+
+    <script>
+        // بيانات المعرض الحقيقية
+        const galleryData = [
+            { id: 1, src: 'image/imag1.jpg', category: 'home', title: 'فيلا فاخرة بالرياض', description: 'تشطيب كامل بألوان مائية' },
+            { id: 2, src: 'image/imag2.jpg', category: 'office', title: 'مكتب شركة تقنية', description: 'تصميم عصري يحفز الإبداع' },
+            { id: 3, src: 'image/imag3.jpg', category: 'decor', title: 'ديكور جبسي متميز', description: 'لمسات فنية مبتكرة' },
+            { id: 4, src: 'image/imag4.jpg', category: 'home', title: 'شقة عائلية', description: 'ألوان هادئة وأنيقة' },
+            { id: 5, src: 'image/imag5.jpg', category: 'office', title: 'قاعة اجتماعات', description: 'بيئة عمل محفزة' },
+            { id: 6, src: 'image/imag6.jpg', category: 'decor', title: 'ديكور مطبخ', description: 'تصميم عملي وجميل' },
+            { id: 7, src: 'image/vido1.mp4', category: 'home', title: 'منزل راقي', description: 'تشطيبات فاخرة' },
+            { id: 8, src: 'image/vido2.mp4', category: 'office', title: 'مكتب محاماة', description: 'أناقة وثقة' }
+        ];
+
+        // تهيئة المعرض
+        function initGallery() {
+            const galleryGrid = document.getElementById('galleryGrid');
+            galleryGrid.innerHTML = '';
+            
+            galleryData.forEach(item => {
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                galleryItem.setAttribute('data-category', item.category);
+                
+                galleryItem.innerHTML = `
+                    <img src="${item.src}" alt="${item.title}" loading="lazy" onerror="this.src='https://via.placeholder.com/400x300/8B5FBF/FFFFFF?text=${encodeURIComponent(item.title)}'">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <h3>${item.title}</h3>
+                            <p>${item.description}</p>
+                        </div>
+                    </div>
+                `;
+                
+                galleryGrid.appendChild(galleryItem);
+            });
+        }
+
+        // تصفية المعرض
+        function filterGallery(category) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            event.target.classList.add('active');
+            
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // عرض/إخفاء قسم المبرمج
+        function toggleDeveloperSection() {
+            const developerSection = document.getElementById('developer');
+            developerSection.classList.toggle('active');
+            
+            if (developerSection.classList.contains('active')) {
+                developerSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // التحقق من صحة النموذج
+        function validateForm() {
+            const projectType = document.getElementById('projectType').value;
+            const projectArea = document.getElementById('projectArea').value;
+            const projectLocation = document.getElementById('projectLocation').value;
+            const clientName = document.getElementById('clientName').value;
+            const clientPhone = document.getElementById('clientPhone').value;
+            const projectMedia = document.getElementById('projectMedia').files;
+            
+            if (!projectType) {
+                alert('⚠️ يرجى اختيار نوع المشروع');
+                return false;
+            }
+            
+            if (!projectArea || projectArea <= 0) {
+                alert('⚠️ يرجى إدخال مساحة صحيحة للمشروع');
+                return false;
+            }
+            
+            if (!projectLocation) {
+                alert('⚠️ يرجى إدخال موقع المشروع');
+                return false;
+            }
+            
+            if (!clientName) {
+                alert('⚠️ يرجى إدخال اسمك الكريم');
+                return false;
+            }
+            
+            const phoneRegex = /^(05)[0-9]{8}$/;
+            if (!phoneRegex.test(clientPhone)) {
+                alert('⚠️ يرجى إدخال رقم هاتف صحيح (يبدأ بـ 05 ويتكون من 10 أرقام)');
+                return false;
+            }
+            
+            if (projectMedia.length === 0) {
+                alert('⚠️ يرجى رفع وسائط للمشروع');
+                return false;
+            }
+            
+            // التحقق من حجم الملفات
+            for (let i = 0; i < projectMedia.length; i++) {
+                if (projectMedia[i].size > 50 * 1024 * 1024) { // 50MB
+                    alert(`⚠️ الملف ${projectMedia[i].name} يتجاوز الحجم المسموح به (50MB)`);
+                    return false;
+                }
+            }
+            
+            return true;
+        }
+
+        // عرض نموذج الرفع
+        function showUploadForm(type) {
+            const uploadForm = document.getElementById('uploadForm');
+            const mediaLabel = document.getElementById('mediaLabel');
+            const mediaHelp = document.getElementById('mediaHelp');
+            const projectMedia = document.getElementById('projectMedia');
+            
+            if (type === 'images') {
+                mediaLabel.innerHTML = 'رفع صور المشروع:';
+                mediaHelp.textContent = 'يمكنك رفع multiple صور (PNG, JPG, WEBP) - الحجم الأقصى 50MB للملف';
+                projectMedia.setAttribute('accept', 'image/*');
+                projectMedia.setAttribute('multiple', 'true');
+            } else if (type === 'video') {
+                mediaLabel.innerHTML = 'رفع فيديو المشروع:';
+                mediaHelp.textContent = 'يمكنك رفع فيديو واحد (MP4, MOV) - الحجم الأقصى 50MB';
+                projectMedia.removeAttribute('multiple');
+                projectMedia.setAttribute('accept', 'video/*');
+            }
+            
+            uploadForm.style.display = 'block';
+            uploadForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        // إرسال المشروع
+        function submitProject() {
+            if (!validateForm()) {
+                return;
+            }
+            
+            const projectType = document.getElementById('projectType').value;
+            const projectArea = document.getElementById('projectArea').value;
+            const projectLocation = document.getElementById('projectLocation').value;
+            const clientName = document.getElementById('clientName').value;
+            const clientPhone = document.getElementById('clientPhone').value;
+            const projectDescription = document.getElementById('projectDescription').value;
+            const projectMedia = document.getElementById('projectMedia').files;
+            
+            // إنشاء رسالة واتساب مفصلة
+            const message = `🎨 طلب استشارة جديدة من الموقع 🎨%0A%0A` +
+                           `👤 الاسم: ${clientName}%0A` +
+                           `📞 الهاتف: ${clientPhone}%0A` +
+                           `🏠 نوع المشروع: ${projectType}%0A` +
+                           `📏 المساحة: ${projectArea} م²%0A` +
+                           `📍 الموقع: ${projectLocation}%0A` +
+                           `📝 الوصف: ${projectDescription}%0A%0A` +
+                           `🖼️ تم رفع ${projectMedia.length} ملف/ملفات%0A%0A` +
+                           `🚀 أريد الحصول على استشارة مجانية وتقدير سعر`;
+            
+            const phone = '+966569634741';
+            const url = `https://wa.me/${phone}?text=${message}`;
+            
+            // محاكاة عملية الرفع
+            showLoadingState();
+            
+            setTimeout(() => {
+                alert('✅ تم إرسال طلبك بنجاح! سنتواصل معك خلال 24 ساعة.');
+                window.open(url, '_blank');
+                resetUploadForm();
+            }, 2000);
+        }
+
+        // حالة التحميل
+        function showLoadingState() {
+            const submitBtn = document.querySelector('#uploadForm .btn');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري إرسال الطلب...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        }
+
+        // إعادة تعيين النموذج
+        function resetUploadForm() {
+            document.getElementById('uploadForm').reset();
+            document.getElementById('uploadForm').style.display = 'none';
+        }
+
+        // فتح واتساب
+        function openWhatsApp(offer = '') {
+            const phone = '+966569634741';
+            const message = offer ? 
+                `مرحباً، أريد الاستفسار عن ${offer}` :
+                'مرحباً، أريد الاستفسار عن خدمات الدهانات';
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // التواصل مع المبرمج
+        function contactDeveloper() {
+            const phone = '773655410';
+            const message = 'مرحباً عبد الله، أريد التواصل معك بخصوص تطوير موقع إلكتروني';
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // التمرير للنقاط
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // إدارة القائمة المتنقلة
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        }
+
+        // تأثير الهيدر عند التمرير
+        function handleScroll() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }
+
+        // التهيئة عند تحميل الصفحة
+        document.addEventListener('DOMContentLoaded', function() {
+            initGallery();
+            
+            // إضافة مستمعي الأحداث
+            document.getElementById('mobileMenuBtn').addEventListener('click', toggleMobileMenu);
+            document.getElementById('developerToggle').addEventListener('click', toggleDeveloperSection);
+            window.addEventListener('scroll', handleScroll);
+            
+            // إضافة مستمعي الأحداث لأزرار التصفية
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.getAttribute('data-filter');
+                    filterGallery(category);
+                });
+            });
+            
+            // إغلاق القائمة المتنقلة عند النقر على رابط
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth <= 992) {
+                        toggleMobileMenu();
+                    }
+                });
+            });
+        });
+
+        // تحسينات إضافية للأداء
+        window.addEventListener('load', function() {
+            // تأثيرات scroll reveal بسيطة
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('.service-card, .gallery-item, .offer-card').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
